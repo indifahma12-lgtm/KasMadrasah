@@ -727,3 +727,22 @@ HALAMAN.Anggaran = async () => {
     };
   } catch (err) { gagal(err); }
 };
+// ===== BENDAHARA = ADMIN =====
+PERAN.admin = 'Bendahara (Admin)';
+PERAN.bendahara = 'Bendahara (Admin)';
+MENU.bendahara = MENU.admin;
+
+const opsiDaftar = document.querySelector('#formDaftar option[value="bendahara"]');
+if (opsiDaftar) opsiDaftar.textContent = 'Bendahara (Admin)';
+
+// Di menu Akun, tampilkan pilihan Bendahara (Admin) satu saja
+const akunSebelumnya = HALAMAN.Akun;
+HALAMAN.Akun = async () => {
+  await akunSebelumnya();
+  document.querySelectorAll('#isi select').forEach(s => {
+    const lama = s.querySelector('option[value="admin"]');
+    if (!lama) return;
+    if (lama.selected) s.value = 'bendahara';
+    lama.remove();
+  });
+};
