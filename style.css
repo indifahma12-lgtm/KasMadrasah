@@ -1,0 +1,88 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f3f6f4; color: #16231d; }
+[hidden] { display: none !important; }
+h1 { font-size: 1.25rem; margin: 0; }
+h2 { font-size: 1.05rem; margin: 0 0 10px; }
+label { display: block; font-size: .85rem; margin-bottom: 10px; }
+input, select, button { font: inherit; font-size: 1rem; padding: 10px; border-radius: 8px; border: 1px solid #c4d3cb; width: 100%; margin-top: 4px; background: #fff; color: inherit; }
+button { background: #0f6b4f; color: #fff; border: 0; cursor: pointer; }
+button.garis { background: transparent; border: 1px solid currentColor; width: auto; padding: 6px 12px; }
+button.hapus { background: #b3261e; width: auto; padding: 4px 10px; font-size: .8rem; margin: 0; }
+#login { min-height: 100vh; display: grid; place-items: center; padding: 16px; }
+#login form { width: 100%; max-width: 380px; }
+.catatan { font-size: .78rem; color: #5b6b63; }
+header { background: #0f6b4f; color: #fff; padding: 12px 16px; display: flex; justify-content: space-between; align-items: center; }
+header small { display: block; opacity: .85; }
+nav { display: flex; gap: 6px; overflow-x: auto; padding: 8px 12px; background: #fff; position: sticky; top: 0; }
+nav button { width: auto; white-space: nowrap; margin: 0; background: #e6efea; color: #16231d; font-size: .9rem; }
+nav button.aktif { background: #0f6b4f; color: #fff; }
+main { max-width: 760px; margin: auto; padding: 12px; }
+.kartu { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 12px; box-shadow: 0 1px 4px #0001; }
+.ringkas { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px; }
+.ringkas .kartu { margin: 0 0 4px; }
+.ringkas b { display: block; font-size: 1.25rem; }
+.gulir { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: .85rem; }
+th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid #e3eae6; }
+.angka { text-align: right; white-space: nowrap; }
+.batang { height: 14px; border-radius: 4px; background: #0f6b4f; min-width: 2px; margin: 3px 0; }
+.batang.keluar { background: #d9822b; }
+.batang.lebih { background: #b3261e; }
+.baris { margin-bottom: 12px; font-size: .85rem; }
+@media print {
+  header, nav, button, .filter { display: none !important; }
+  .kartu { box-shadow: none; }
+  body { background: #fff; }
+}
+
+/* ===== TEMA PINK - UNGU ===== */
+body {
+  color: #2d1b45;
+  min-height: 100vh;
+  background:
+    linear-gradient(160deg, rgba(255,143,200,.45), rgba(123,47,247,.45)),
+    url('latar.jpg') center / cover,
+    url('latar.png') center / cover,
+    linear-gradient(160deg, #ffb6d9, #c77dff 55%, #7b2ff7);
+  background-attachment: fixed;
+}
+.kartu { background: rgba(255,255,255,.9); box-shadow: 0 6px 20px rgba(70,20,120,.2); }
+header { background: linear-gradient(90deg, #d6338a, #7b2ff7); }
+nav { background: rgba(255,255,255,.9); }
+button, nav button.aktif { background: linear-gradient(90deg, #d6338a, #7b2ff7); color: #fff; }
+nav button { background: #f6e6ff; color: #2d1b45; }
+button.garis { background: transparent; }
+button.hapus { background: #b3261e; }
+a { color: #7b2ff7; }
+input, select { border-color: #d9bdf0; }
+#isiContoh, #contohKas { color: #6a1fd0 !important; background: rgba(255,255,255,.9); }
+.batang { background: #7b2ff7; }
+.batang.keluar { background: #e8559f; }
+.batang.lebih { background: #b3261e; }
+th, td { border-bottom-color: #eadcf7; }
+@media print { body { background: #fff; } }
+
+/* ===== KOTAK GELEMBUNG TRANSPARAN ===== */
+.kartu {
+  background: linear-gradient(145deg, rgba(255,255,255,.65), rgba(255,255,255,.4));
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255,255,255,.75);
+  border-radius: 28px;
+  padding: 20px;
+  box-shadow: 0 8px 28px rgba(90,30,140,.25), inset 0 1px 10px rgba(255,255,255,.6);
+  color: #24103d;
+}
+input, select { background: rgba(255,255,255,.75); border-radius: 16px; }
+button { border-radius: 999px; }
+nav { background: rgba(255,255,255,.55); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+.catatan { color: #4a3566; }
+@media print { .kartu { background: #fff; box-shadow: none; } }
+
+/* lebih transparan */
+.kartu {
+  background: rgba(255,255,255,.2);
+  -webkit-backdrop-filter: blur(7px);
+  backdrop-filter: blur(7px);
+}
+h2, label, td, th, .catatan, .kartu b { text-shadow: 0 0 5px #fff, 0 0 10px #fff; }

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KasMadrasah - MA Nahdlatul Ulama</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="login">
+    <!-- Form masuk -->
+    <form id="formLogin" class="kartu">
+      <h1>KasMadrasah</h1>
+      <p>Sistem Informasi Keuangan<br><strong>MA Nahdlatul Ulama</strong></p>
+      <label>Email <input name="email" type="email" required></label>
+      <label>Password <input name="pass" type="password" required></label>
+      <button>Masuk</button>
+      <p class="catatan"><a href="#" id="keDaftar">Belum punya akun? Daftar</a> | <a href="#" id="lupa">Lupa password</a></p>
+    </form>
+
+    <!-- Form daftar -->
+    <form id="formDaftar" class="kartu" hidden>
+      <h1>Daftar Akun</h1>
+      <label>Nama lengkap <input name="nama" required></label>
+      <label>Email <input name="email" type="email" required></label>
+      <label>Password (minimal 6 karakter) <input name="pass" type="password" minlength="6" required></label>
+      <label>Saya adalah
+        <select name="sebagai">
+          <option value="wali">Wali murid</option>
+          <option value="bendahara">Bendahara</option>
+          <option value="kepala">Kepala madrasah</option>
+        </select>
+      </label>
+      <label>NIS anak (khusus wali murid) <input name="nis"></label>
+      <label>Kode rahasia (khusus bendahara/kepala) <input name="kode"></label>
+      <button>Daftar</button>
+      <p class="catatan"><a href="#" id="keLogin">Sudah punya akun? Masuk</a></p>
+    </form>
+  </section>
+
+  <div id="app" hidden>
+    <header>
+      <div><strong>KasMadrasah MA NU</strong> <small id="siapa"></small></div>
+      <button id="keluar" class="garis">Keluar</button>
+    </header>
+    <nav id="menu"></nav>
+    <main id="isi"></main>
+  </div>
+
+  <!-- Urutan script jangan diubah -->
+  <script src="https://www.gstatic.com/firebasejs/13.5.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/13.5.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
