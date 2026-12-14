@@ -20,8 +20,7 @@ Proyek UAS mata kuliah Aplikasi Komputer Manajemen.
 
 | Peran | Hak akses |
 |---|---|
-| Admin (operator) | Semua menu, termasuk mengelola akun |
-| Bendahara | Mengelola pemasukan, pengeluaran, SPP, anggaran, dan laporan |
+| Bendahara (Admin) | Mengelola pemasukan, pengeluaran, SPP, anggaran, laporan, dan akun |
 | Kepala Madrasah | Melihat beranda, anggaran, dan laporan |
 | Wali Murid | Melihat tagihan SPP anak dan mengirim bukti pembayaran |
 
